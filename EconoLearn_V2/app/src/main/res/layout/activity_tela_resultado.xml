@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/txtTituloResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quiz Finalizado"
+        android:textStyle="bold"
+        android:textSize="30sp"/>
+
+    <TextView
+        android:id="@+id/txtPontuacao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 / 0"
+        android:textSize="26sp"
+        android:layout_marginTop="30dp"/>
+
+    <TextView
+        android:id="@+id/txtDesempenho"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Você acertou 0%"
+        android:textSize="18sp"
+        android:layout_marginTop="15dp"/>
+
+    <Button
+        android:id="@+id/btnJogarNovamente"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#0F5132"
+        android:text="Jogar Novamente"
+        android:textColorLink="@color/white" />
+
+    <Button
+        android:id="@+id/btnVoltarMenu"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#0F5132"
+        android:text="Voltar ao Menu"
+        android:textColorLink="@color/white" />
+
+</LinearLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/txtBoasVindas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp" />
+
+
+    <Button
+        android:id="@+id/btnQuiz"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#0F5132"
+        android:text="Quiz Econômico"
+        android:textColor="@color/white"
+        android:textColorLink="@color/white" />
+
+    <Button
+        android:id="@+id/btnForca"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#0F5132"
+        android:text="Forca Econômica"
+        android:textColor="@color/white"
+        android:textColorLink="@color/white" />
+
+</LinearLayout>
